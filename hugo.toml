@@ -14,9 +14,13 @@ theme = ["PaperMod"]
     # TODO: swap in the 2nd Edition product links from lauriejjames.com/store once they exist
     [[params.secondEdition.items]]
       title = "About Faces™ – 2nd Edition – Paperback (autographed)"
-      price = "$20.00"
+      price = "$25.00"
       url = "https://www.lauriejjames.com/store"
     [[params.secondEdition.items]]
       title = "About Faces™ – 2nd Edition – Hardback (autographed)"
-      price = "$40.00"
+      price = "$50.00"
+      url = "https://www.lauriejjames.com/store"
+    [[params.secondEdition.items]]
+      title = "About Faces™ – 2nd Edition – Paperback + Hardback Bundle (autographed)"
+      price = "$65.00"
       url = "https://www.lauriejjames.com/store"
